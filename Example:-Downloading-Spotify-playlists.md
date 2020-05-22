@@ -13,3 +13,5 @@
 5. Run the app. Open `start.bat` or `start.sh` depending on your OS.
 
 6. For this step you need [youtube-dl](https://youtube-dl.org/). Open the terminal, `cd` to where you have the app and type `youtube-dl --audio-format best -f bestaudio --batch-file="./result.txt" --max-filesize 8M -c -i`. This will download the songs.
+
+7. Optionally, use [ffmpeg](https://ffmpeg.org/) and [Picard](https://picard.musicbrainz.org/) to convert the songs and tag them. For the best quality and small file sizes, use [opus](https://opus-codec.org/) with a [bitrate of 128kbps](https://wiki.xiph.org/Opus_Recommended_Settings).
