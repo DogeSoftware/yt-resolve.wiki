@@ -8,7 +8,7 @@
 
 3. For the output, use `File` (it can be also called `Export to file`), and select the format to be TXT.
 
-4. Start the process. Once it finishes, you'll get a file called `My Spotify Playlist.txt`. Open that file and copy everything from there to `queries.txt`.
+4. Start the process. Once it finishes, you'll get a file called `My Spotify Playlist.txt`. Open that file and copy everything from there to `queries.txt` in the `data` folder.
 
 5. Run the app. Open `start.bat` or `start.sh` depending on your OS.
 
